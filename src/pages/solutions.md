@@ -55,6 +55,7 @@ description: Applications & Solutions with Signal K Support
 #### Platforms
 
 - [Locations](https://activecaptain.com/locations/index.php) by [ActiveCaptain](https://activecaptain.com/index.php) can use data in Signal K format.
+- [PostgSail](https://openplotter.cloud/) : open source logbook and monitoring platform. The [signalk-postgsail](https://www.npmjs.com/package/signalk-postgsail) plugin feeds vessel telemetry to a PostgreSQL backend, which automatically logs voyages, stays and moorages with no manual start or stop. Maps, trip statistics, timelapse, alerting by email, Pushover or Telegram, Grafana dashboards, exports to GPX, GeoJSON and KML, and an MCP server for querying your vessel data with AI assistants. Self-hosted or hosted, [source on GitHub](https://github.com/xbgmsharp/postgsail).
 
 See the [Open Source for SignalK](https://boat-tech-directory.rhizomatics.org.uk/open-source-projects/#signalk) section of the [Boat Tech Directory](https://boat-tech-directory.rhizomatics.org.uk) for more SignalK apps and projects. The directory is also available as an offline SignalK plugin.
 

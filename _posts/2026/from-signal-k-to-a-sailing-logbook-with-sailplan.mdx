@@ -1,0 +1,40 @@
+---
+publishDate: 2026-12-25
+title: 'From Signal K to a sailing logbook with Sailplan (beta)'
+author: Łukasz Olek
+image: ~/assets/images/sailplan-connect.png
+category: Release
+tags: [logbook, sailplan, plugin, cloud]
+excerpt: 'Sailplan Connect is a new open source plugin that sends your track and instrument readings from Signal K to a passage planner and logbook. It is in beta and needs testers.'
+metadata:
+  description: 'How the Sailplan Connect plugin records passages from Signal K, what it does without internet, and what data leaves the boat.'
+---
+
+I make [Sailplan](https://sailplan.net), a passage planner for web and iOS. It already kept a logbook, but the track came from the phone. The boat usually knows better: it has a GPS that stays on, and it knows the wind, the depth and the speed through the water.
+
+Sailplan Connect is a Signal K plugin that sends those readings to Sailplan. It is open source.
+
+**This is a beta.** I have tested it with Signal K Server 2.38 and a simulator, but not yet on a passage. It is not a navigation or safety system.
+
+## What it does
+
+- Records position, speed and course from the boat, also when the phone is locked or ashore.
+- Shows depth, true and apparent wind, and speed next to the planned route.
+- Compares speed through water with the boat's polar.
+- Keeps the readings with each logbook entry, from the moment you wrote it.
+
+If there is no speed through water, there is no polar percentage. Speed over ground includes current, so the plugin never uses it as a substitute. A reading older than 30 seconds counts as missing.
+
+## Without internet
+
+The plugin writes samples to disk and sends them, oldest first, when the connection returns. The queue holds up to 30 days or 100 MB and survives a restart.
+
+## What leaves the boat
+
+The plugin only reads from Signal K and only makes outgoing connections. It sends data about your own boat: time, position, speed and course, and, unless you switch them off, wind, depth, heading, water temperature and engine state. It does not send AIS targets, the boat's name or its MMSI. Readings are deleted after 90 days, or when you unpair the device.
+
+## Try it
+
+In the Signal K App Store the plugin is listed as `signalk-sailplan`. Install it, then follow [the setup guide](https://sailplan.net/en/integrations/signalk). The plugin shows a short code that you type in Sailplan. You need a free account, and the [Sailplan beta for iPhone and iPad](https://testflight.apple.com/join/sxU5DbYt) to record and to see live instruments.
+
+If you run a Raspberry Pi or a Cerbo GX and can try a short trip, I would like to hear what happened. The code and issues are [on GitHub](https://github.com/lukaszolek/signalk-sailplan).

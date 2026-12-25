@@ -37,6 +37,7 @@ description: Applications & Solutions with Signal K Support
 - [Aqua Map](http://www.globalaquamaps.com) : Marine navigation app for iOS and Android with Signal K over WiFi capability.
 - [AngelNav](https://www.angelnav.co.uk/) : Navigation app for iPad and iPhone. Learn more at [angelnav.co.uk](https://www.angelnav.co.uk/).
 - [Rivers & Seas](https://riversandseas.app/en/guides/signal-k-boat-data-on-iphone) : Boat navigation for iPhone and iPad with Apple Watch support. Connects to Signal K for live boat data, AIS and compatible autopilot control. While cruising, Rivers & Seas automatically shows the relevant waterway, bridges, locks, navigation notices and vessel traffic ahead.
+- [Sailplan](https://sailplan.net/en/integrations/signalk) : Passage planner for web and iOS. Its open source [Signal K plugin](https://github.com/lukaszolek/signalk-sailplan) (beta) records the track from the boat's GPS and shows depth, wind and polar performance next to the plan.
 
 #### Operating Systems Gateway Controllers
 

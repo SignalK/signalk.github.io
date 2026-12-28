@@ -29,6 +29,7 @@ description: Applications & Solutions with Signal K Support
 - [WilhelmSK](https://itunes.apple.com/us/app/wilhelmsk/id1150499484?mt=8) : Highly customizable Signal K application for iOS with Apple Watch support
 - [SailRacer.net](http://sailracer.net) : Tactical app for iOS and Android - helps to make decisions faster. Polars, Charts, Wind graphs, Signal K, Google wear and much more.
 - [SKipper](https://www.skipperapp.net/) : Highly customizable Signal K application for Linux, Android, IOS, Windows and web!
+- [CapMate](https://capmate.app) : Anchor watch and boat instruments for iPhone, iPad and Android, with apps for Apple Watch, Wear OS and Garmin watches. Connects directly to a Signal K server over HTTP and WebSocket. Currently in open beta.
 
 #### Chart Plotting, Navigation
 
